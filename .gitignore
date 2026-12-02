@@ -1,0 +1,9 @@
+# SQL Server & OS temporary files
+*.bak
+*.trn
+*.ldf
+*.mdf
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*.docx
