@@ -1,12 +1,12 @@
-# 🗄️ Enterprise Database Management & Monitoring System (AdventureWorks 2022)
+﻿# ðŸ—„ï¸ Enterprise Database Management & Monitoring System (AdventureWorks 2022)
 
-**University of Limpopo — Final-Year Database Administration Group Project (Group 11)**  
+**University of Limpopo â€” Final-Year Database Administration Group Project (Group 11)**  
 **Module:** `SCOA031 / SCO031` (Database Administration Project 1, 2026)  
 **Platform:** Microsoft SQL Server (T-SQL) | SQL Server Management Studio (SSMS) | SQL Server Agent | Database Mail  
 
 ---
 
-## 🎯 Project Overview
+## ðŸŽ¯ Project Overview
 
 Appointed as Database Administrators (DBAs) for an enterprise operating on the **AdventureWorks 2022** database, **Group 11** designed, implemented, secured, optimized, and automated a complete database management and monitoring system.
 
@@ -14,7 +14,7 @@ Appointed as Database Administrators (DBAs) for an enterprise operating on the *
 
 ---
 
-## 🛠️ System Architecture & Implemented Modules (Parts A – F)
+## ðŸ› ï¸ System Architecture & Implemented Modules (Parts A â€“ F)
 
 | Part | Focus Area | Key Implementations | SQL Scripts |
 |:---:|:---|:---|:---|
@@ -27,7 +27,7 @@ Appointed as Database Administrators (DBAs) for an enterprise operating on the *
 
 ---
 
-## 📸 Practical Demonstrations & Visual Proof
+## ðŸ“¸ Practical Demonstrations & Visual Proof
 
 ### Part A: Stored Procedures (Data Management & Reporting)
 | Adding New Customer | Updating Product Prices |
@@ -79,23 +79,24 @@ Appointed as Database Administrators (DBAs) for an enterprise operating on the *
 
 ---
 
-## 📁 Repository Structure
+## ðŸ“ Repository Structure
 
 ```text
 adventureworks-dba-management-system/
-├── README.md                              # Project summary & visual demonstrations
-├── .gitignore                             # Git ignore rules
-├── Documentation/
-│   └── GROUP 11 DOCUMENTATION.docx        # Full technical & operational DBA report
-├── Demonstrations/                        # Practical execution screenshots (Parts A–F)
-│   ├── PartA/ ... PartF/
-└── SQL Scripts/                           # Modular T-SQL implementation & test scripts
-    ├── PartA/                             # Data management, reporting & test scripts
-    ├── PartB/                             # Roles, permissions, users & RBAC tests
-    ├── PartC/                             # Indexing, query optimization & monitoring
-    ├── PartD/                             # Full, differential, log backups & restore
-    ├── PartE/                             # AuditTable, triggers, Database Mail & alerts
-    └── PartF/                             # Maintenance procedures, DBCC & Agent jobs
+â”œâ”€â”€ README.md                              # Project summary & visual demonstrations
+â”œâ”€â”€ .gitignore                             # Git ignore rules
+â”œâ”€â”€ Documentation/
+â”‚   â””â”€â”€ GROUP 11 DOCUMENTATION.docx        # Full technical & operational DBA report
+â”œâ”€â”€ Demonstrations/                        # Practical execution screenshots (Parts Aâ€“F)
+â”‚   â”œâ”€â”€ PartA/ ... PartF/
+â””â”€â”€ SQL Scripts/                           # Modular T-SQL implementation & test scripts
+    â”œâ”€â”€ PartA/                             # Data management, reporting & test scripts
+    â”œâ”€â”€ PartB/                             # Roles, permissions, users & RBAC tests
+    â”œâ”€â”€ PartC/                             # Indexing, query optimization & monitoring
+    â”œâ”€â”€ PartD/                             # Full, differential, log backups & restore
+    â”œâ”€â”€ PartE/                             # AuditTable, triggers, Database Mail & alerts
+    â””â”€â”€ PartF/                             # Maintenance procedures, DBCC & Agent jobs
 ```
 
-> **Security Note:** Hardcoded SMTP credentials in `SQL Scripts/PartE/PartE_DatabaseMail.sql` have been replaced with a `<YOUR_GMAIL_APP_PASSWORD>` placeholder before publishing.
+> **Setup Note:** To enable Database Mail alerts in a local SQL Server instance, replace `<YOUR_GMAIL_APP_PASSWORD>` in `SQL Scripts/PartE/PartE_DatabaseMail.sql` with your own SMTP application password.
+
